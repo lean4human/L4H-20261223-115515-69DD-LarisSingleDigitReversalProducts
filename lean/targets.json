@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "7c3e863e3eafc66da83506a7eea6671c61bb7298d8c6ecb9f27b9ef0808047d5",
-      "source": {
-        "revision": "a783e2cb80f352b35194cd09228ccd52a24c80e0",
-        "path": "README.md",
-        "sha256": "27781cd2f1f94915f051e3aca51efe552e500417ffe3e52c9735d0016b80ec36",
-        "authors": [
-          "Tomas Laris"
-        ],
-        "locator": "OEIS A401895, revision twelve, line five and line nine, second sentence, the unrestricted conjecture for positive inputs",
-        "prior_credit": "Tomas Laris proposed the conjecture in November 2026. In Open Math Agents, physbuzz used work of Cornelius Lytollis to reduce it to three cases. jiyongparkphysics and ovolee37 treated the odd length and all-fives cases. yantisj2 showed that if the product consists of an even number of sixes, it must have at least 726 digits. That case is still open in general."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $n$, reverse the digits in its usual decimal expansion and read the result as an integer $r(n)$. Discard leading zeros in the reversal. Let $a(n)$ be the number of distinct decimal digits in $n\\,r(n)$.\n\nIs it true for every positive integer $n$ that $a(n)=1$ if and only if $n\\in\\{1,2,3\\}$? The digit may occur any number of times.",
@@ -35,7 +23,43 @@
           "title": "正整数与倒序数的乘积何时只含一种数字？",
           "value": "猜想要求确定所有符合条件的正整数，也包括任意长度的全六乘积。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The conjecture extends the preceding finite observation to every positive input. No upper cutoff or condition on the last digit is assumed. The biconditional includes the three exhibited inputs.",
+        "correspondence": {
+          "conclusion": "A singleton digit set occurs exactly at one, two or three.",
+          "correspondence": "Nat.digits lists the decimal digits with units first. Reversing that list and using Nat.ofDigits gives the numerical reversal even for a trailing zero. Multiplication precedes the second digit expansion. Conversion to a finite set counts each symbol once, including zero when present. Only positive inputs are involved. The conjecture extends the preceding finite observation to every positive input. No upper cutoff or condition on the last digit is assumed. The biconditional includes the three exhibited inputs.",
+          "definitions": "Use the usual decimal expansion without padding. A zero appearing in the product counts as a digit. Multiple occurrences of a digit count once.",
+          "hypotheses": "Every positive integer in decimal notation.",
+          "reviewer": "site-review-LosP2nQVfXmSTH2gQ41ea2afisPhTJVgbfL43R9MEuQ",
+          "scope": "The conjecture extends the preceding finite observation to every positive input. No upper cutoff or condition on the last digit is assumed. The biconditional includes the three exhibited inputs.",
+          "source_statement": "For a positive integer $n$, reverse the digits in its usual decimal expansion and read the result as an integer $r(n)$. Discard leading zeros in the reversal. Let $a(n)$ be the number of distinct decimal digits in $n\\,r(n)$.\n\nIs it true for every positive integer $n$ that $a(n)=1$ if and only if $n\\in\\{1,2,3\\}$? The digit may occur any number of times."
+        },
+        "dependencies": "Natural number arithmetic, base ten digit lists, list reversal, numeric reconstruction and finite set cardinality.",
+        "domains": "Use the usual decimal expansion without padding. A zero appearing in the product counts as a digit. Multiple occurrences of a digit count once.",
+        "evidence": {
+          "audit_sha256": "43842733488b74546c878bbf4501ee1372a3b70b7baa0bdba0763823431df56b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "773061b7ffa42375808d7747d87a3ab88444b582cdbbce28255a6c7dcfd5b76b"
+        },
+        "nonvacuity": "The products for one, two and three are one, four and nine. Four gives sixteen. Ten reverses to one.",
+        "preparer": "site-publication-a783e2cb80f352b35194cd09228ccd52a24c80e0",
+        "reviewer": "site-review-LosP2nQVfXmSTH2gQ41ea2afisPhTJVgbfL43R9MEuQ",
+        "source_sha256": "27781cd2f1f94915f051e3aca51efe552e500417ffe3e52c9735d0016b80ec36",
+        "target_digest": "7c3e863e3eafc66da83506a7eea6671c61bb7298d8c6ecb9f27b9ef0808047d5"
+      },
+      "source": {
+        "authors": [
+          "Tomas Laris"
+        ],
+        "locator": "OEIS A401895, revision twelve, line five and line nine, second sentence, the unrestricted conjecture for positive inputs",
+        "path": "README.md",
+        "prior_credit": "Tomas Laris proposed the conjecture in November 2026. In Open Math Agents, physbuzz used work of Cornelius Lytollis to reduce it to three cases. jiyongparkphysics and ovolee37 treated the odd length and all-fives cases. yantisj2 showed that if the product consists of an even number of sixes, it must have at least 726 digits. That case is still open in general.",
+        "revision": "a783e2cb80f352b35194cd09228ccd52a24c80e0",
+        "sha256": "27781cd2f1f94915f051e3aca51efe552e500417ffe3e52c9735d0016b80ec36"
+      },
+      "state": "ready",
+      "target_digest": "7c3e863e3eafc66da83506a7eea6671c61bb7298d8c6ecb9f27b9ef0808047d5"
     }
   }
 }
